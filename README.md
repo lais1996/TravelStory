@@ -26,5 +26,5 @@ Die mobile Anwendung basiert auf folgenden Technologien und Frameworks:
 ## Installation und Konfiguration
 Um die mobile Anwendung lokal zu installieren und zu konfigurieren, folgen Sie bitte den Anweisungen in der Installationsanleitung.
 
-##Unterstützung und Mitwirkung
+## Unterstützung und Mitwirkung
 Wenn Sie Fragen, Probleme oder Vorschläge haben, können Sie gerne ein Issue in diesem Repository erstellen oder uns per E-Mail kontaktieren.
