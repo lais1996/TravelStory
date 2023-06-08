@@ -16,6 +16,9 @@ import com.example.travelstory.databinding.FragmentRegisterBinding;
 
 import java.util.Objects;
 
+import de.fh_zwickau.mobileanwendungproject.R;
+import de.fh_zwickau.mobileanwendungproject.databinding.FragmentRegisterBinding;
+
 public class RegisterFragment extends Fragment {
 
     FragmentRegisterBinding binding;
