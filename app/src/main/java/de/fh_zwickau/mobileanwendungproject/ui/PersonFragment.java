@@ -40,5 +40,23 @@ public class PersonFragment extends Fragment {
         return binding.getRoot();
     }
 
+    @Override
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+
+
+        binding.yourName.setText(prefs.getString("name",""));
+        binding.yourEmail.setText(prefs.getString("email",""));
+        binding.yourPassword.setText(prefs.getString("password",""));
+        binding.yourPhone.setText(prefs.getString("phone",""));
+
+        binding.addPost.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Navigation.findNavController(view).navigate(
+                        R.id.action_personFragment_to_addPostFragment);
+            }
+        });
 
     }
+}
