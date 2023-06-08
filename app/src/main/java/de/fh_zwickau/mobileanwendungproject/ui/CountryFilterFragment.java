@@ -26,5 +26,49 @@ public class CountryFilterFragment extends Fragment {
     ArrayList<Story> story, country;
     StoryAdapter adapter;
 
+    @Override
+    public View onCreateView(LayoutInflater inflater, ViewGroup container,
+                             Bundle savedInstanceState) {
+        // Inflate the layout for this fragment
+        binding = FragmentCountryFilterBinding.inflate(inflater, container, false);
 
+        location = getArguments().getString("location");
+
+        return binding.getRoot();
+    }
+
+    @Override
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+
+        StoryData storyData = new StoryData();
+
+        jsonText =storyData.readJSON(getContext());
+        story = new ArrayList<>();
+
+        story = storyData.parseJSON(jsonText,getContext());
+
+        country = storyData.getCountry(location, story);
+
+        adapter = new StoryAdapter(getContext(), country);
+
+
+        binding.rvStoriesCountry.setAdapter(adapter);
+
+        binding.rvStoriesCountry.setOnItemClickListener(new AdapterView.OnItemClickListener() {
+            @Override
+            public void onItemClick(AdapterView<?> adapterView, View view, int i, long l) {
+
+                Story myCustomObject = new Story(country.get(i));
+                Bundle bundle = new Bundle();
+                bundle.putParcelable("myCustomObject", myCustomObject);
+
+                Navigation.findNavController(view).navigate(
+                        R.id.action_countryFilterFragment_to_detailsFragment, bundle);
+
+            }
+        });
+
+
+    }
 }
