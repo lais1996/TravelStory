@@ -12,22 +12,10 @@
         android:theme="@style/Theme.MobileAnwendungProject"
         tools:targetApi="31">
         <activity
-            android:name=".Feed_list"
+            android:name=".EnterActivity"
             android:exported="false" />
         <activity
-            android:name=".InsideApp.Feed"
-            android:exported="false" />
-        <activity
-            android:name=".EnterApp.HavingAccount"
-            android:exported="false" />
-        <activity
-            android:name=".EnterApp.Email_singUp"
-            android:exported="false" />
-        <activity
-            android:name=".EnterApp.Login_siete"
-            android:exported="false" />
-        <activity
-            android:name=".EnterApp.MainActivity"
+            android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
