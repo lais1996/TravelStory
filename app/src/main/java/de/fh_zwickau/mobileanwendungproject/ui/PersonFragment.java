@@ -14,8 +14,6 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
-import com.example.travelstory.R;
-import com.example.travelstory.databinding.FragmentPersonBinding;
 
 import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentPersonBinding;
