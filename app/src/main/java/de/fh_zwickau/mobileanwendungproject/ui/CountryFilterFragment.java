@@ -19,6 +19,7 @@ import java.util.ArrayList;
 
 import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.data.Story;
+import de.fh_zwickau.mobileanwendungproject.data.StoryData;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentCountryFilterBinding;
 
 public class CountryFilterFragment extends Fragment {
