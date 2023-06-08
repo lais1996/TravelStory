@@ -188,7 +188,41 @@ public class WelcomeFragment extends Fragment {
 
     }
 
+    private void imageSliderSetup() {
+        ArrayList<SlideModel> imageList = new ArrayList<SlideModel>();
 
+        imageList.add(
+                new SlideModel(
+                        R.drawable.verbal,
+                        "The Verbal Story",
+                        ScaleTypes.FIT
+                )
+        );
+        imageList.add(
+                new SlideModel(
+                        R.drawable.paraverbal,
+                        "The paraverbal Story",
+                        ScaleTypes.FIT
+                )
+        );
+        imageList.add(
+                new SlideModel(
+                        R.drawable.nonverbal,
+                        "The nonVerbal Story",
+                        ScaleTypes.FIT
+                )
+        );
+        imageList.add(
+                new SlideModel(
+                        R.drawable.proxemic,
+                        "The proxemic Story",
+                        ScaleTypes.FIT
+                )
+        );
+
+        ImageSlider imageSlider = binding.imageSlider;
+        imageSlider.setImageList(imageList);
+    }
 
 
 }
