@@ -13,8 +13,7 @@ import androidx.navigation.Navigation;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-
-
+import android.widget.Toast;
 
 import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentLoginBinding;
@@ -80,5 +79,31 @@ public class LoginFragment extends Fragment {
 
     }
 
+    private boolean checkLogin(){
+        email = binding.emailTil.getEditText().getText().toString();
+        password = binding.password.getEditText().getText().toString();
+        if(email.isEmpty() || password.isEmpty()){
 
+            if(email.isEmpty())
+                Toast.makeText(requireActivity(), "Please Enter Email",
+                        Toast.LENGTH_LONG).show();
+
+            if(password.isEmpty())
+                Toast.makeText(requireActivity(), "Please Enter your Password",
+                        Toast.LENGTH_LONG).show();
+        }else if(!prefs.getString("email", "").equals(email)
+        || !prefs.getString("password","").equals(password)){
+
+            if(!prefs.getString("email","").equals(email))
+                Toast.makeText(requireActivity(),
+                        "Please Check your Email or Create new Account",
+                        Toast.LENGTH_SHORT).show();
+
+            if(!prefs.getString("password","").equals(password))
+                Toast.makeText(requireActivity(), "Please Check your Password",
+                        Toast.LENGTH_SHORT).show();
+        }else return true;
+
+        return false;
     }
+}

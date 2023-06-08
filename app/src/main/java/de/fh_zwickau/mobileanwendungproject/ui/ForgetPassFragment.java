@@ -13,6 +13,9 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Toast;
 
+import de.fh_zwickau.mobileanwendungproject.R;
+import de.fh_zwickau.mobileanwendungproject.databinding.FragmentForgetPassBinding;
+
 public class ForgetPassFragment extends Fragment {
 
     FragmentForgetPassBinding binding;

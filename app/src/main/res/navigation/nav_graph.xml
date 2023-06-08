@@ -50,6 +50,9 @@
             app:destination="@id/enterActivity"
             app:popUpTo="@id/enterActivity"
             app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_forgetPassFragment"
+            app:destination="@id/forgetPassFragment" />
     </fragment>
     <fragment
         android:id="@+id/registerFragment"
@@ -65,4 +68,13 @@
         android:name="de.fh_zwickau.mobileanwendungproject.EnterActivity"
         android:label="activity_enter"
         tools:layout="@layout/activity_enter" />
+    <fragment
+        android:id="@+id/forgetPassFragment"
+        android:name="de.fh_zwickau.mobileanwendungproject.ui.ForgetPassFragment"
+        android:label="fragment_forget_pass"
+        tools:layout="@layout/fragment_forget_pass" >
+        <action
+            android:id="@+id/action_forgetPassFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
 </navigation>
