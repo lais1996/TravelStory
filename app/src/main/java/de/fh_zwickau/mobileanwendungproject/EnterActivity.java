@@ -16,6 +16,7 @@ public class EnterActivity extends AppCompatActivity {
 
     SharedPreferences prefs;
     SharedPreferences.Editor prefsEditor;
+    BottomNavigationView navigation;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -27,7 +28,7 @@ public class EnterActivity extends AppCompatActivity {
         prefsEditor = prefs.edit();
 
 
-        BottomNavigationView navigation = findViewById(R.id.bottomNavigationView);
+         navigation = findViewById(R.id.bottomNavigationView);
         NavController navController = Navigation.findNavController(this,
                 R.id.nav_host_fragment);
         NavigationUI.setupWithNavController(navigation, navController);

@@ -95,7 +95,7 @@ public class RegisterFragment extends Fragment {
                         Toast.LENGTH_LONG).show();
 
             if(password.length() < 8)
-                Toast.makeText(requireActivity(), "Please check your Password = 8",
+                Toast.makeText(requireActivity(), "Please check your Password = 8 or more",
                         Toast.LENGTH_LONG).show();
 
 
