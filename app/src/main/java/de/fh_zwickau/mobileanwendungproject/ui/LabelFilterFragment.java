@@ -14,7 +14,6 @@ import androidx.navigation.Navigation;
 import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.adapter.StoryAdapter;
 import de.fh_zwickau.mobileanwendungproject.data.Story;
-import de.fh_zwickau.mobileanwendungproject.data.StoryData;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentLabelFilterBinding;
 
 import java.util.ArrayList;
