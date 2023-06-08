@@ -18,6 +18,9 @@
             app:destination="@id/countryFilterFragment"
             app:popUpTo="@id/countryFilterFragment"
             app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_welcomeFragment_to_labelFilterFragment"
+            app:destination="@id/labelFilterFragment" />
     </fragment>
     <fragment
         android:id="@+id/personFragment2"
@@ -29,4 +32,9 @@
         android:name="de.fh_zwickau.mobileanwendungproject.ui.CountryFilterFragment"
         android:label="fragment_country_filter"
         tools:layout="@layout/fragment_country_filter" />
+    <fragment
+        android:id="@+id/labelFilterFragment"
+        android:name="de.fh_zwickau.mobileanwendungproject.ui.LabelFilterFragment"
+        android:label="fragment_label_filter"
+        tools:layout="@layout/fragment_label_filter" />
 </navigation>
