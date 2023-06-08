@@ -14,7 +14,6 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
-
 import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentPersonBinding;
 

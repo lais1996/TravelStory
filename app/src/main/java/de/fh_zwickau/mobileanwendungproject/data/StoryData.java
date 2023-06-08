@@ -5,9 +5,8 @@ import android.content.SharedPreferences;
 import android.util.Log;
 import android.view.contentcapture.ContentCaptureCondition;
 
-
-
-
+import de.fh_zwickau.mobileanwendungproject.R;
+import de.fh_zwickau.mobileanwendungproject.db.FavDB;
 
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -18,9 +17,6 @@ import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Objects;
-
-import de.fh_zwickau.mobileanwendungproject.R;
-import de.fh_zwickau.mobileanwendungproject.db.FavDB;
 
 public class StoryData {
 

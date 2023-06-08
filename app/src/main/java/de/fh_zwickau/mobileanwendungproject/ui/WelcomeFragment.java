@@ -40,7 +40,7 @@ public class WelcomeFragment extends Fragment {
         binding.ownExperience.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToLabelFilterFragment action = WelcomeFragmentDirections
                         .actionWelcomeFragmentToLabelFilterFragment("Own Experience");
 
@@ -51,7 +51,7 @@ public class WelcomeFragment extends Fragment {
         binding.hearSay.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToLabelFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToLabelFilterFragment("Hearsay");
@@ -63,7 +63,7 @@ public class WelcomeFragment extends Fragment {
         binding.german.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment("German");
@@ -75,7 +75,7 @@ public class WelcomeFragment extends Fragment {
         binding.finland.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment("Finland");
@@ -87,7 +87,7 @@ public class WelcomeFragment extends Fragment {
         binding.poland.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment("Poland");
@@ -99,7 +99,7 @@ public class WelcomeFragment extends Fragment {
         binding.italy.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment("Italy");
@@ -111,7 +111,7 @@ public class WelcomeFragment extends Fragment {
         binding.unitedkingdom.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment(
@@ -124,7 +124,7 @@ public class WelcomeFragment extends Fragment {
         binding.argentina.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment(
@@ -137,7 +137,7 @@ public class WelcomeFragment extends Fragment {
         binding.brazil.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment(
@@ -150,7 +150,7 @@ public class WelcomeFragment extends Fragment {
         binding.switzerland.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment(
@@ -163,7 +163,7 @@ public class WelcomeFragment extends Fragment {
         binding.seychelles.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment(
@@ -176,7 +176,7 @@ public class WelcomeFragment extends Fragment {
         binding.unitedstates.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-               de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
+                de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragmentDirections
                         .ActionWelcomeFragmentToCountryFilterFragment action =
                         WelcomeFragmentDirections
                                 .actionWelcomeFragmentToCountryFilterFragment(

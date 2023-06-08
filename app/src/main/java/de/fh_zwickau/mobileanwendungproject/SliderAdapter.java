@@ -1,4 +1,4 @@
-package com.example.travelstory;
+package de.fh_zwickau.mobileanwendungproject;
 
 public class SliderAdapter {
 }

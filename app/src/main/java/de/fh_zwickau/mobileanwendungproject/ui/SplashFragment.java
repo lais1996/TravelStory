@@ -19,7 +19,6 @@ import android.view.ViewGroup;
 import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentSplashBinding;
 
-
 public class SplashFragment extends Fragment {
 
     FragmentSplashBinding binding;

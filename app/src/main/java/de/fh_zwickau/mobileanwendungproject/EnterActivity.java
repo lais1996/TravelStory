@@ -1,14 +1,13 @@
 package de.fh_zwickau.mobileanwendungproject;
 
-import androidx.appcompat.app.AppCompatActivity;
-import androidx.navigation.NavController;
-import androidx.navigation.Navigation;
-import androidx.navigation.ui.NavigationUI;
-
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.navigation.NavController;
+import androidx.navigation.Navigation;
+import androidx.navigation.ui.NavigationUI;
 
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 
@@ -16,7 +15,6 @@ public class EnterActivity extends AppCompatActivity {
 
     SharedPreferences prefs;
     SharedPreferences.Editor prefsEditor;
-    BottomNavigationView navigation;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -28,7 +26,7 @@ public class EnterActivity extends AppCompatActivity {
         prefsEditor = prefs.edit();
 
 
-         navigation = findViewById(R.id.bottomNavigationView);
+        BottomNavigationView navigation = findViewById(R.id.bottomNavigationView);
         NavController navController = Navigation.findNavController(this,
                 R.id.nav_host_fragment);
         NavigationUI.setupWithNavController(navigation, navController);

@@ -8,13 +8,11 @@ import android.widget.BaseAdapter;
 import android.widget.ImageView;
 import android.widget.TextView;
 
-import de.fh_zwickau.mobileanwendungproject.R;
-import de.fh_zwickau.mobileanwendungproject.data.Story;
-
 import java.util.ArrayList;
 import java.util.Objects;
 
-
+import de.fh_zwickau.mobileanwendungproject.R;
+import de.fh_zwickau.mobileanwendungproject.data.Story;
 
 public class FavouriteAdapter extends BaseAdapter {
 

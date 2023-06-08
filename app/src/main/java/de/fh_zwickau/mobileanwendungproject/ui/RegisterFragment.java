@@ -1,17 +1,18 @@
 package de.fh_zwickau.mobileanwendungproject.ui;
 
 import static android.content.Context.MODE_PRIVATE;
+
 import android.content.SharedPreferences;
 import android.os.Bundle;
-import androidx.annotation.NonNull;
-import androidx.annotation.Nullable;
-import androidx.fragment.app.Fragment;
-import androidx.navigation.Navigation;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Toast;
 
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+import androidx.navigation.Navigation;
 
 import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentRegisterBinding;
@@ -76,7 +77,7 @@ public class RegisterFragment extends Fragment {
         if(binding.firstname.getText().toString().isEmpty() ||
                 binding.lastname.getText().toString().isEmpty() ||
                 email.isEmpty() || confirmPassword.isEmpty()
-                || password.length() < 8 || phone.length() != 11){
+                || password.length() != 8 || phone.length() != 11){
 
             if(binding.firstname.getText().toString().isEmpty())
                 Toast.makeText(requireActivity(), "Please Enter First Name",
@@ -94,8 +95,8 @@ public class RegisterFragment extends Fragment {
                 Toast.makeText(requireActivity(), "Please Enter Email",
                         Toast.LENGTH_LONG).show();
 
-            if(password.length() < 8)
-                Toast.makeText(requireActivity(), "Please check your Password = 8 or more",
+            if(password.length() != 8)
+                Toast.makeText(requireActivity(), "Please check your Password = 8",
                         Toast.LENGTH_LONG).show();
 
 

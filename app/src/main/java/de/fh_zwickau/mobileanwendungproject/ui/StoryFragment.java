@@ -17,13 +17,13 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 
+import java.util.ArrayList;
+
 import de.fh_zwickau.mobileanwendungproject.adapter.StoryAdapter;
 import de.fh_zwickau.mobileanwendungproject.data.Story;
 import de.fh_zwickau.mobileanwendungproject.data.StoryData;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentStoryBinding;
 import de.fh_zwickau.mobileanwendungproject.db.FavDB;
-
-import java.util.ArrayList;
 
 public class StoryFragment extends Fragment {
 

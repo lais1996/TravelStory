@@ -7,11 +7,10 @@ import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.TextView;
 
-import de.fh_zwickau.mobileanwendungproject.R;
-import de.fh_zwickau.mobileanwendungproject.data.Story;
 import java.util.ArrayList;
 
-
+import de.fh_zwickau.mobileanwendungproject.R;
+import de.fh_zwickau.mobileanwendungproject.data.Story;
 
 
 public class StoryAdapter extends BaseAdapter {
