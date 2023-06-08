@@ -76,7 +76,7 @@ public class RegisterFragment extends Fragment {
         if(binding.firstname.getText().toString().isEmpty() ||
                 binding.lastname.getText().toString().isEmpty() ||
                 email.isEmpty() || confirmPassword.isEmpty()
-                || password.length() != 8 || phone.length() != 11){
+                || password.length() < 8 || phone.length() != 11){
 
             if(binding.firstname.getText().toString().isEmpty())
                 Toast.makeText(requireActivity(), "Please Enter First Name",
@@ -94,7 +94,7 @@ public class RegisterFragment extends Fragment {
                 Toast.makeText(requireActivity(), "Please Enter Email",
                         Toast.LENGTH_LONG).show();
 
-            if(password.length() != 8)
+            if(password.length() < 8)
                 Toast.makeText(requireActivity(), "Please check your Password = 8",
                         Toast.LENGTH_LONG).show();
 
