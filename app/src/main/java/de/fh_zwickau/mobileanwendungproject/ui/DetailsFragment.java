@@ -10,7 +10,8 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
-
+import de.fh_zwickau.mobileanwendungproject.data.Story;
+import de.fh_zwickau.mobileanwendungproject.databinding.FragmentDetailsBinding;
 
 
 public class DetailsFragment extends Fragment {

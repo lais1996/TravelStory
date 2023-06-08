@@ -1,19 +1,15 @@
 package de.fh_zwickau.mobileanwendungproject.ui;
 
 import android.os.Bundle;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.AdapterView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 import androidx.navigation.Navigation;
-
-import android.view.LayoutInflater;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.AdapterView;
-import android.widget.Toast;
-
-
 
 import java.util.ArrayList;
 
@@ -27,7 +23,7 @@ public class CountryFilterFragment extends Fragment {
     FragmentCountryFilterBinding binding;
     String jsonText, location;
     ArrayList<Story> story, country;
-    StoryAdapter adapter;
+    // StoryAdapter adapter;
 
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
@@ -53,10 +49,10 @@ public class CountryFilterFragment extends Fragment {
 
         country = storyData.getCountry(location, story);
 
-        adapter = new StoryAdapter(getContext(), country);
+        /*adapter = new StoryAdapter(getContext(), country);
 
 
-        binding.rvStoriesCountry.setAdapter(adapter);
+        binding.rvStoriesCountry.setAdapter(adapter);*/
 
         binding.rvStoriesCountry.setOnItemClickListener(new AdapterView.OnItemClickListener() {
             @Override
