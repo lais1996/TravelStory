@@ -13,10 +13,20 @@
         <action
             android:id="@+id/action_welcomeFragment_to_personFragment2"
             app:destination="@id/personFragment2" />
+        <action
+            android:id="@+id/action_welcomeFragment_to_countryFilterFragment"
+            app:destination="@id/countryFilterFragment"
+            app:popUpTo="@id/countryFilterFragment"
+            app:popUpToInclusive="true" />
     </fragment>
     <fragment
         android:id="@+id/personFragment2"
         android:name="de.fh_zwickau.mobileanwendungproject.ui.PersonFragment"
         android:label="fragment_person"
         tools:layout="@layout/fragment_person" />
+    <fragment
+        android:id="@+id/countryFilterFragment"
+        android:name="de.fh_zwickau.mobileanwendungproject.ui.CountryFilterFragment"
+        android:label="fragment_country_filter"
+        tools:layout="@layout/fragment_country_filter" />
 </navigation>
