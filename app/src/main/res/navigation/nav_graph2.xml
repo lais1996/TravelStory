@@ -6,7 +6,7 @@
     app:startDestination="@id/welcomeFragment">
     <fragment
         android:id="@+id/welcomeFragment"
-        android:name="de.fh_zwickau.mobileanwendungproject.ui.WelcomeFragment"
+        android:name="com.example.travelstory.ui.WelcomeFragment"
         android:label="fragment_welcome"
         tools:layout="@layout/fragment_welcome" >
         <action
@@ -32,12 +32,12 @@
     </fragment>
     <fragment
         android:id="@+id/detailsFragment"
-        android:name="de.fh_zwickau.mobileanwendungproject.ui.DetailsFragment"
+        android:name="com.example.travelstory.ui.DetailsFragment"
         android:label="fragment_details"
         tools:layout="@layout/fragment_details" />
     <fragment
         android:id="@+id/favoriteFragment"
-        android:name="de.fh_zwickau.mobileanwendungproject.ui.FavoriteFragment"
+        android:name="com.example.travelstory.ui.FavoriteFragment"
         android:label="fragment_favorite"
         tools:layout="@layout/fragment_favorite" >
         <action
@@ -46,7 +46,7 @@
     </fragment>
     <fragment
         android:id="@+id/storyFragment"
-        android:name="de.fh_zwickau.mobileanwendungproject.ui.StoryFragment"
+        android:name="com.example.travelstory.ui.StoryFragment"
         android:label="fragment_story"
         tools:layout="@layout/fragment_story" >
         <action
@@ -55,7 +55,7 @@
     </fragment>
     <fragment
         android:id="@+id/personFragment"
-        android:name="de.fh_zwickau.mobileanwendungproject.ui.PersonFragment"
+        android:name="com.example.travelstory.ui.PersonFragment"
         android:label="fragment_person"
         tools:layout="@layout/fragment_person" >
         <action
@@ -64,12 +64,12 @@
     </fragment>
     <activity
         android:id="@+id/mainActivity"
-        android:name="de.fh_zwickau.mobileanwendungproject.MainActivity"
+        android:name="com.example.travelstory.MainActivity"
         android:label="activity_main"
         tools:layout="@layout/activity_main" />
     <fragment
         android:id="@+id/countryFilterFragment"
-        android:name="de.fh_zwickau.mobileanwendungproject.ui.CountryFilterFragment"
+        android:name="com.example.travelstory.ui.CountryFilterFragment"
         android:label="fragment_country_filter"
         tools:layout="@layout/fragment_country_filter" >
         <argument
@@ -81,7 +81,7 @@
     </fragment>
     <fragment
         android:id="@+id/labelFilterFragment"
-        android:name="de.fh_zwickau.mobileanwendungproject.ui.LabelFilterFragment"
+        android:name="com.example.travelstory.ui.LabelFilterFragment"
         android:label="fragment_label_filter"
         tools:layout="@layout/fragment_label_filter" >
         <action
@@ -93,7 +93,7 @@
     </fragment>
     <fragment
         android:id="@+id/addPostFragment"
-        android:name="de.fh_zwickau.mobileanwendungproject.ui.AddPostFragment"
+        android:name="com.example.travelstory.ui.AddPostFragment"
         android:label="fragment_add_post"
         tools:layout="@layout/fragment_add_post" >
         <action
