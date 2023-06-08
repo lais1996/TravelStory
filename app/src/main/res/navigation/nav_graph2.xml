@@ -31,10 +31,23 @@
         android:id="@+id/countryFilterFragment"
         android:name="de.fh_zwickau.mobileanwendungproject.ui.CountryFilterFragment"
         android:label="fragment_country_filter"
-        tools:layout="@layout/fragment_country_filter" />
+        tools:layout="@layout/fragment_country_filter" >
+        <action
+            android:id="@+id/action_countryFilterFragment_to_detailsFragment"
+            app:destination="@id/detailsFragment" />
+    </fragment>
     <fragment
         android:id="@+id/labelFilterFragment"
         android:name="de.fh_zwickau.mobileanwendungproject.ui.LabelFilterFragment"
         android:label="fragment_label_filter"
-        tools:layout="@layout/fragment_label_filter" />
+        tools:layout="@layout/fragment_label_filter" >
+        <action
+            android:id="@+id/action_labelFilterFragment_to_detailsFragment"
+            app:destination="@id/detailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="de.fh_zwickau.mobileanwendungproject.ui.DetailsFragment"
+        android:label="fragment_details"
+        tools:layout="@layout/fragment_details" />
 </navigation>
