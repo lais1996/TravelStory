@@ -11,10 +11,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Toast;
-import com.example.travelstory.R;
-import com.example.travelstory.databinding.FragmentRegisterBinding;
 
-import java.util.Objects;
 
 import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentRegisterBinding;
