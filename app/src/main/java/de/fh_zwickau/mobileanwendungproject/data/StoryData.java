@@ -1,9 +1,6 @@
 package de.fh_zwickau.mobileanwendungproject.data;
 
 import android.content.Context;
-import android.content.SharedPreferences;
-import android.util.Log;
-import android.view.contentcapture.ContentCaptureCondition;
 
 import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.db.FavDB;

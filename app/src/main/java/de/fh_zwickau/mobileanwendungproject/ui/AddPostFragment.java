@@ -15,7 +15,6 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.DatePicker;
-import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.Toast;
 
@@ -23,7 +22,6 @@ import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentAddPostBinding;
 import de.fh_zwickau.mobileanwendungproject.db.FavDB;
 
-import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Objects;
 

@@ -5,25 +5,25 @@ import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.os.Bundle;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
+
 import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.AdapterView;
 import android.widget.Toast;
-
-import androidx.annotation.NonNull;
-import androidx.annotation.Nullable;
-import androidx.fragment.app.Fragment;
-import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
-
-import java.util.ArrayList;
-
+import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.adapter.StoryAdapter;
 import de.fh_zwickau.mobileanwendungproject.data.Story;
 import de.fh_zwickau.mobileanwendungproject.data.StoryData;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentStoryBinding;
 import de.fh_zwickau.mobileanwendungproject.db.FavDB;
+
+import java.util.ArrayList;
 
 public class StoryFragment extends Fragment {
 

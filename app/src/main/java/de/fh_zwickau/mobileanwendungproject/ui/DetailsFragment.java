@@ -1,14 +1,16 @@
 package de.fh_zwickau.mobileanwendungproject.ui;
 
 import android.os.Bundle;
-import android.view.LayoutInflater;
-import android.view.View;
-import android.view.ViewGroup;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+
+import de.fh_zwickau.mobileanwendungproject.R;
 import de.fh_zwickau.mobileanwendungproject.data.Story;
 import de.fh_zwickau.mobileanwendungproject.databinding.FragmentDetailsBinding;
 
