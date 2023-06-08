@@ -20,6 +20,11 @@
             app:destination="@id/loginFragment"
             app:popUpTo="@id/loginFragment"
             app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_enterActivity"
+            app:destination="@id/enterActivity"
+            app:popUpTo="@id/enterActivity"
+            app:popUpToInclusive="true" />
     </fragment>
     <fragment
         android:id="@+id/startFragment"
@@ -40,6 +45,11 @@
         <action
             android:id="@+id/action_loginFragment_to_registerFragment"
             app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_enterActivity"
+            app:destination="@id/enterActivity"
+            app:popUpTo="@id/enterActivity"
+            app:popUpToInclusive="true" />
     </fragment>
     <fragment
         android:id="@+id/registerFragment"
@@ -50,4 +60,9 @@
             android:id="@+id/action_registerFragment_to_loginFragment"
             app:destination="@id/loginFragment" />
     </fragment>
+    <activity
+        android:id="@+id/enterActivity"
+        android:name="de.fh_zwickau.mobileanwendungproject.EnterActivity"
+        android:label="activity_enter"
+        tools:layout="@layout/activity_enter" />
 </navigation>
